@@ -671,6 +671,12 @@ variants:
           Vendor management: technical counterpart to datacenters and development and support
           vendors.
       - es: >-
+          Mejora progresiva de la gestión: participación en la implementación parcial de PMBOK en
+          CONASET, partiendo por tres pilares iniciales.
+        en: >-
+          Progressive management improvement: took part in a partial PMBOK rollout at CONASET,
+          starting from three initial pillars.
+      - es: >-
           Evaluación de soluciones: paso de prototipos a sistemas desplegados identificando
           brechas de seguridad y límites de escalabilidad.
         en: >-

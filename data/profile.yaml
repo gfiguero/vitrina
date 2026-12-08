@@ -592,3 +592,87 @@ variants:
         en: >-
           Working across an organisation's areas: coordinating municipalities, ministries, public
           services and vendors to implement and sustain improvements.
+
+  security:
+    label:
+      es: "Seguridad de la información y riesgo tecnológico"
+      en: "Information security and technology risk"
+
+    headline:
+      es: "Ingeniero de Software · Seguridad de Aplicaciones, Control de Accesos y Cumplimiento"
+      en: "Software Engineer · Application Security, Access Control and Compliance"
+
+    tagline:
+      es: >-
+        Construyo y opero sistemas que manejan información sensible, con la seguridad, la
+        trazabilidad y el control de accesos diseñados desde el inicio y no agregados al final.
+      en: >-
+        I build and run systems that handle sensitive information, with security, traceability
+        and access control designed in from the start rather than bolted on at the end.
+
+    summary:
+      es: >
+        Ingeniero de software con más de 15 años de experiencia en sistemas para organizaciones
+        públicas y privadas que manejan información sensible. En el Estado operé el sistema de
+        exámenes de conducir que usan las municipalidades, con responsabilidad sobre bases de
+        datos, respaldos, migraciones y pruebas de seguridad, y fui la contraparte técnica con
+        los datacenters del Ministerio de Transportes y con los proveedores externos. También
+        fui jefe de proyecto de SIEC3, el sistema de estadísticas de accidentes de tránsito de
+        Carabineros.
+
+        Hoy, como miembro del equipo fundador de CaptaLog, participo en las decisiones de
+        producto, técnicas y de negocio de una plataforma de cumplimiento normativo con traza
+        de auditoría, autenticación OpenID Connect, permisos por recurso y análisis estático de
+        seguridad en cada cambio. Busco llevar esa práctica a la gestión de la seguridad de la
+        información: riesgos, controles, proveedores y cumplimiento.
+      en: >
+        Software engineer with 15+ years building systems that handle sensitive information for
+        public and private organisations. In government I ran the driving test system used by
+        municipalities, responsible for databases, backups, migrations and security testing, and
+        acted as technical counterpart to the Ministry of Transport's datacenters and external
+        vendors. I was also project lead of SIEC3, the national police's road accident statistics
+        system.
+
+        Today, as a founding team member at CaptaLog, I take part in product, technical and
+        business decisions for a compliance platform with an audit trail, OpenID Connect
+        authentication, per-resource permissions and static security analysis on every change.
+        I want to bring that practice to information security management: risks, controls,
+        vendors and compliance.
+
+    specialties:
+      - es: >-
+          Control de accesos: autenticación OpenID Connect con PKCE, permisos por usuario y
+          recurso, y ventanas de acceso con control horario.
+        en: >-
+          Access control: OpenID Connect authentication with PKCE, per-user and per-resource
+          permissions, and time-based access windows.
+      - es: >-
+          Seguridad en el ciclo de desarrollo: análisis estático con Brakeman y
+          eslint-plugin-security, pruebas automatizadas e integración continua en cada cambio.
+        en: >-
+          Security in the development lifecycle: static analysis with Brakeman and
+          eslint-plugin-security, automated tests and continuous integration on every change.
+      - es: >-
+          Continuidad operacional: respaldos, migraciones, pruebas de seguridad y recuperación
+          sobre sistemas en producción del Estado.
+        en: >-
+          Operational continuity: backups, migrations, security testing and recovery on
+          production government systems.
+      - es: >-
+          Trazabilidad y cumplimiento: plataformas con traza de auditoría para inspecciones,
+          acciones correctivas y evidencia.
+        en: >-
+          Traceability and compliance: platforms with an audit trail for inspections, corrective
+          actions and evidence.
+      - es: >-
+          Gestión de proveedores: contraparte técnica frente a datacenters y proveedores de
+          desarrollo y soporte.
+        en: >-
+          Vendor management: technical counterpart to datacenters and development and support
+          vendors.
+      - es: >-
+          Evaluación de soluciones: paso de prototipos a sistemas desplegados identificando
+          brechas de seguridad y límites de escalabilidad.
+        en: >-
+          Solution assessment: taking prototypes to deployed systems while identifying security
+          gaps and scalability limits.

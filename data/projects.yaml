@@ -73,17 +73,19 @@ projects:
     repo: null  # el repositorio es privado
     role: { es: Autor, en: Author }
     period: "2026"
-    stack: [Ruby on Rails 8, Docker, Kamal]
-    tags: [civic-tech, sector-publico, documentos]
+    stack: [Ruby on Rails 8, Docker, Kamal, Mercado Pago]
+    tags: [civic-tech, sector-publico, documentos, pagos]
     summary:
       es: >-
         Digitaliza el certificado de residencia chileno: los vecinos lo solicitan, pagan y
         descargan en línea mientras la junta de vecinos verifica identidad de forma remota. El
-        PDF lleva código QR y una URL pública de verificación.
+        PDF lleva código QR y una URL pública de verificación. El cobro está integrado con
+        Mercado Pago.
       en: >-
         Digitises the Chilean certificate of residence: residents request, pay for and download
         it online while their neighbourhood association verifies identity remotely. The PDF
-        carries a QR code and a public verification URL.
+        carries a QR code and a public verification URL. Payment is integrated with Mercado
+        Pago.
     highlights: []
 
   - id: hyprub

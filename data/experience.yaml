@@ -21,8 +21,8 @@ roles:
     start: 2024-12
     end: null
     current: true
-    stack: [Ruby on Rails 8, MySQL 8, Amazon RDS, Amazon EC2, React Native, Expo, TypeScript, SQLite, Go, MCP]
-    tags: [saas, movil, offline-first, fundador, ia, producto, calidad]
+    stack: [Ruby on Rails 8, MySQL 8, Amazon RDS, Amazon EC2, React Native, Expo, TypeScript, SQLite, Go, MCP, Mercado Pago]
+    tags: [saas, movil, offline-first, fundador, ia, producto, calidad, pagos]
     highlights:
       - es: >-
           Miembro del equipo fundador, con participación en las decisiones de producto,
@@ -57,6 +57,13 @@ roles:
           backend generates and publishes the contract for every payload and the app consumes it
           as a fixture, so its transformation tests fail when the contract moves. Divergence
           between the two sides surfaces in CI instead of in the field.
+      - es: >-
+          Integración de cobros con Mercado Pago en modalidad marketplace, con pagos divididos
+          (split): cada cobro se reparte entre la cuenta del vendedor y la comisión de la
+          plataforma.
+        en: >-
+          Integrated Mercado Pago payments in marketplace mode with split payments: each charge
+          is divided between the seller's account and the platform fee.
       - es: >-
           Diseño e implementación del sistema de autenticación de la plataforma sobre OpenID
           Connect con PKCE.

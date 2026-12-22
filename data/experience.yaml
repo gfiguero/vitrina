@@ -86,13 +86,15 @@ roles:
           measured coverage on the web platform. Linting, formatting and static security
           analysis run on every commit.
       - es: >-
-          Diseño y construcción de la integración MCP, que expone la plataforma a asistentes de
-          inteligencia artificial para creación de tareas, edición y publicación de pautas,
-          gestión de incidencias y consulta documental.
+          Diseño y construcción de la integración de LLMs mediante MCP: un servidor que expone la
+          plataforma como herramientas que los modelos invocan por function calling, para crear
+          tareas, editar y publicar pautas, gestionar incidencias y consultar documentos, con
+          los permisos de cada usuario. Sobre él corren flujos agénticos de varios pasos.
         en: >-
-          Designed and built the MCP integration, exposing the platform to AI assistants for
-          task creation, checklist editing and publishing, issue management and document
-          lookup.
+          Designed and built the LLM integration through MCP: a server exposing the platform as
+          tools models invoke through function calling, to create tasks, edit and publish
+          checklists, manage issues and look up documents, under each user's permissions.
+          Multi-step agentic workflows run on top of it.
       - es: >-
           Mantención de un CLI en Go para ejecutar comandos directamente contra el backend de la
           plataforma, desarrollado y mantenido con agentes de IA bajo revisión humana.

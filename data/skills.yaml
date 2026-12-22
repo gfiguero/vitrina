@@ -97,7 +97,7 @@ groups:
         opencode as a model-agnostic harness, local models through Ollama when the code cannot
         leave the machine, and an agentic workflow with one worktree per task and human review
         before merging.
-    items: [MCP, Claude Code, opencode, Ollama, { es: modelos locales, en: local models }, LLM tooling]
+    items: [MCP, { es: integración de LLMs, en: LLM integration }, Function calling, { es: flujos agénticos, en: agentic workflows }, Claude Code, opencode, Ollama, { es: modelos locales, en: local models }]
   - id: documents
     label: { es: Documentación digital, en: Digital documents }
     featured: false

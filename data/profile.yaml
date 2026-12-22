@@ -64,10 +64,13 @@ summary:
 # Ejes de especialización: lo que te diferencia, no lo que sabes usar.
 specialties:
   - es: >-
-      Integración de inteligencia artificial en flujos de trabajo internos mediante Model
-      Context Protocol (MCP).
+      Integración de LLMs en productos y flujos de trabajo: servidores Model Context Protocol
+      (MCP) con herramientas que los modelos invocan por function calling, y flujos agénticos
+      que operan sobre el dominio real de la plataforma.
     en: >-
-      Integrating AI into internal workflows through the Model Context Protocol (MCP).
+      Integrating LLMs into products and workflows: Model Context Protocol (MCP) servers with
+      tools models invoke through function calling, and agentic workflows operating on the
+      platform's real domain.
   - es: >-
       Aplicaciones móviles offline-first para trabajo en terreno: captura de información sin
       conectividad y sincronización posterior con conciliación de datos, aplicable a sectores
@@ -304,6 +307,103 @@ variants:
         en: >-
           Infrastructure and production operations, and dealing directly with datacenters and
           vendors as technical counterpart.
+
+  municipal:
+    label:
+      es: "Municipalidades: inspecciones en terreno, gestión de solicitudes y servicios al vecino"
+      en: "Municipalities: field inspections, request management and resident services"
+
+    headline:
+      es: "Ingeniero de Software Fullstack · Sistemas para Municipalidades y Trabajo en Terreno"
+      en: "Fullstack Software Engineer · Systems for Municipalities and Field Work"
+
+    tagline:
+      es: >-
+        Conozco la municipalidad desde adentro y desde el soporte a los municipios, y construyo
+        el software que ordena el trabajo en terreno: registro digital de cada actuación,
+        asignación, seguimiento e informes.
+      en: >-
+        I know municipalities from the inside and from supporting them, and I build the software
+        that organises field work: digital records of every action, assignment, follow-up and
+        reporting.
+
+    summary:
+      es: >
+        Ingeniero de software fullstack con más de 15 años de experiencia, buena parte de ella
+        con municipalidades. En la Municipalidad de Quillota planifiqué y desarrollé el sistema
+        de gestión de solicitudes del registro social y de rutas de visita en terreno de la
+        Dirección de Desarrollo Comunal. En CONASET operé por tres años el sistema de exámenes
+        de conducir que usan las municipalidades: soporte directo a los municipios, bases de
+        datos, migraciones, respaldos, pruebas de seguridad, y la contraparte técnica con los
+        datacenters del Ministerio de Transportes y con los proveedores. Ahí también participé
+        en la implementación parcial de PMBOK.
+
+        Hoy, como miembro del equipo fundador de CaptaLog, diseño, construyo y opero una
+        plataforma de inspecciones en terreno: pautas configurables, una aplicación móvil para
+        iOS y Android que funciona sin conexión y sincroniza sin perder datos, tareas e
+        incidencias con seguimiento, y una traza de auditoría que se sostiene después. Es el
+        tipo de herramienta que piden los reglamentos de inspección municipal: cada actuación
+        registrada en un formulario digital, con fotos, firmas, asignación y derivación.
+      en: >
+        Fullstack software engineer with 15+ years of experience, much of it with
+        municipalities. At the Municipality of Quillota I planned and built the social registry
+        request and field visit route management system for the Community Development
+        Department. At CONASET I ran for three years the driving test system used by
+        municipalities: direct support to municipalities, databases, migrations, backups,
+        security testing, and acting as technical counterpart to the Ministry of Transport
+        datacenters and vendors. There I also took part in a partial PMBOK rollout.
+
+        Today, as a founding team member at CaptaLog, I design, build and run a field
+        inspection platform: configurable checklists, an iOS and Android app that works offline
+        and syncs without data loss, tasks and issues with follow-up, and an audit trail that
+        holds up afterwards. It is the kind of tool municipal inspection regulations call for:
+        every action recorded in a digital form, with photos, signatures, assignment and
+        referral.
+
+    specialties:
+      - es: >-
+          Inspecciones y trabajo en terreno: aplicación móvil offline-first que registra cada
+          actuación con fotos y firmas, aunque no haya señal, y sincroniza sin pérdida de datos.
+        en: >-
+          Field inspections and field work: an offline-first mobile app that records every
+          action with photos and signatures, even without signal, and syncs without data loss.
+      - es: >-
+          Asignación, seguimiento y derivación: tareas e incidencias con responsables y plazos,
+          y reportes e indicadores que se generan solos a partir de lo registrado.
+        en: >-
+          Assignment, follow-up and referral: tasks and issues with owners and deadlines, and
+          reports and indicators generated from what was recorded.
+      - es: >-
+          Sistemas municipales: gestión de solicitudes del registro social y de rutas de visita
+          en terreno para la Dirección de Desarrollo Comunal de Quillota.
+        en: >-
+          Municipal systems: social registry request and field visit route management for the
+          Community Development Department in Quillota.
+      - es: >-
+          Operación del sistema de exámenes de conducir de las municipalidades en CONASET:
+          soporte a municipios, bases de datos, migraciones, respaldos y pruebas de seguridad.
+        en: >-
+          Operated the municipal driving test system at CONASET: support to municipalities,
+          databases, migrations, backups and security testing.
+      - es: >-
+          Formularios configurables con múltiples tipos de pregunta y estructuras anidadas, y
+          formularios públicos accesibles con el Kit Digital de gob.cl.
+        en: >-
+          Configurable forms with multiple question types and nested structures, and accessible
+          public forms with the gob.cl Digital Kit.
+      - es: >-
+          Contraparte técnica con datacenters y proveedores, y participación en la
+          implementación de PMBOK en CONASET.
+        en: >-
+          Technical counterpart to datacenters and vendors, and took part in the PMBOK rollout
+          at CONASET.
+      - es: >-
+          Entrega de punta a punta con calidad sostenida: pruebas automatizadas, análisis
+          estático de seguridad y observabilidad, con desarrollo asistido por agentes de IA bajo
+          revisión humana.
+        en: >-
+          End-to-end delivery with sustained quality: automated tests, static security analysis
+          and observability, with agent-assisted development under human review.
 
   php:
     label:

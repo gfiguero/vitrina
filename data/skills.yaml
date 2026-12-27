@@ -37,6 +37,39 @@ groups:
       es: "MySQL (incluida versión 8 sobre Amazon RDS), PostgreSQL, DB2. Diseño relacional y consultas avanzadas."
       en: "MySQL (including 8 on Amazon RDS), PostgreSQL, DB2. Relational design and advanced queries."
     items: [MySQL, PostgreSQL, SQLite, DB2, Amazon RDS]
+  - id: management
+    label: { es: Gestión y liderazgo, en: Management and leadership }
+    featured: true
+    note:
+      es: >-
+        Jefe de proyecto en SIEC3 y en el sistema de ficha social de Quillota; contraparte
+        técnica frente a los datacenters del Ministerio de Transportes y a proveedores externos;
+        participación en la implementación de PMBOK en CONASET y en la medición de un indicador
+        de cumplimiento del Ministerio; decisiones de producto, técnicas y de negocio en el
+        equipo fundador de CaptaLog. Resuelvo problemas sin manual: sistemas abandonados sin
+        documentación, fallas que no se reproducen y prototipos que hay que llevar a producción.
+      en: >-
+        Project lead on SIEC3 and on Quillota's social registry system; technical counterpart to
+        the Ministry of Transport datacenters and external vendors; took part in a PMBOK rollout
+        at CONASET and in measuring a ministry compliance indicator; product, technical and
+        business decisions on CaptaLog's founding team. I solve problems with no manual:
+        abandoned undocumented systems, failures that do not reproduce and prototypes that have
+        to reach production.
+    items:
+      - { es: Liderazgo de equipos, en: Team leadership }
+      - { es: Gestión de proyectos, en: Project management }
+      - PMBOK
+      - { es: Planificación y seguimiento, en: Planning and tracking }
+      - { es: Gestión de proveedores, en: Vendor management }
+      - { es: Indicadores de gestión (KPI), en: Performance indicators (KPI) }
+      - { es: Resolución de problemas, en: Problem solving }
+      - { es: Toma de decisiones, en: Decision making }
+      - { es: Levantamiento de requerimientos, en: Requirements gathering }
+      - { es: Relación con contrapartes y usuarios, en: Stakeholder management }
+      - { es: Control de costos, en: Cost control }
+      - { es: Comunicación efectiva, en: Effective communication }
+      - { es: Excel avanzado, en: Advanced Excel }
+      - Power BI
   - id: data
     label: { es: Datos e inteligencia de negocios, en: Data and business intelligence }
     featured: true
@@ -47,7 +80,7 @@ groups:
       en: >-
         Preparing and moving data from data warehouses and production databases into BI tools,
         and building indicator dashboards for the business.
-    items: [Power BI, Tableau, Amazon QuickSight, data warehouse, SQL, Excel]
+    items: [Power BI, Tableau, Amazon QuickSight, data warehouse, SQL, { es: Excel avanzado, en: Advanced Excel }]
   - id: infra
     label: { es: Infraestructura y DevOps, en: Infrastructure and DevOps }
     featured: true
@@ -62,7 +95,7 @@ groups:
       en: >-
         REST API design and integration. HTTP at specification level: method semantics, PATCH
         and cache behaviour.
-    items: [REST, HTTP, OAuth2, OpenID Connect, PKCE, Clave Única, webhooks, { es: sincronización offline, en: offline sync }, { es: ingesta IoT, en: IoT ingestion }]
+    items: [REST, HTTP, OAuth2, OpenID Connect, PKCE, webhooks, { es: sincronización offline, en: offline sync }, { es: ingesta IoT, en: IoT ingestion }]
   - id: quality
     label: { es: Calidad, pruebas y observabilidad, en: Quality, testing and observability }
     featured: true
@@ -89,15 +122,18 @@ groups:
         Dos frentes. Construir para la IA: servidores MCP propios que exponen una plataforma a
         asistentes, con su modelo de dominio y sus permisos. Y desarrollar con ella: Claude Code
         y opencode como entorno agnóstico de modelo, modelos locales vía Ollama cuando el código
-        no puede salir de la máquina, y un flujo de trabajo agéntico con un worktree por tarea y
-        revisión humana antes de integrar.
+        no puede salir de la máquina, y un flujo de trabajo agéntico con un worktree por tarea,
+        especificaciones y convenciones escritas, guardrails, un ciclo de retroalimentación con
+        pruebas y análisis en cada cambio, evals de lo generado y revisión humana antes de
+        integrar.
       en: >-
         Two fronts. Building for AI: in-house MCP servers exposing a platform to assistants,
         with its domain model and its permissions. And building with it: Claude Code and
         opencode as a model-agnostic harness, local models through Ollama when the code cannot
-        leave the machine, and an agentic workflow with one worktree per task and human review
-        before merging.
-    items: [MCP, { es: integración de LLMs, en: LLM integration }, Function calling, { es: flujos agénticos, en: agentic workflows }, Claude Code, opencode, Ollama, { es: modelos locales, en: local models }]
+        leave the machine, and an agentic workflow with one worktree per task, written specs
+        and conventions, guardrails, a feedback loop with tests and analysis on every change,
+        evals of the generated output and human review before merging.
+    items: [MCP, { es: integración de LLMs, en: LLM integration }, Function calling, { es: flujos agénticos, en: agentic workflows }, { es: desarrollo guiado por especificaciones, en: spec-driven development }, Guardrails, Evals, Claude Code, opencode, Ollama, { es: modelos locales, en: local models }]
   - id: documents
     label: { es: Documentación digital, en: Digital documents }
     featured: false

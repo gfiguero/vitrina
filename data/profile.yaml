@@ -48,6 +48,12 @@ summary:
     plataforma SaaS de inspecciones en terreno y cumplimiento normativo para industrias
     pesadas en Latinoamérica. Trabajo cómodo muy por debajo de la capa de aplicación cuando el
     problema lo exige.
+
+    Sumo a lo técnico la gestión: he sido jefe de proyecto, contraparte técnica de datacenters
+    y proveedores del Estado, participé en la implementación de PMBOK en CONASET y en la
+    medición de indicadores de cumplimiento, y hoy tomo decisiones de producto y de negocio.
+    Me buscan para los problemas sin manual: sistemas abandonados sin documentación, fallas
+    que no se reproducen y prototipos que hay que llevar a producción.
   en: >
     Software engineer with 15+ years across fullstack development, infrastructure
     administration and cloud services. A consolidated track record in national and local
@@ -60,6 +66,12 @@ summary:
     Today I am a software engineer and founding team member at CaptaLog, a SaaS
     platform for field inspections and regulatory compliance in Latin American heavy industry.
     I am comfortable well below the application layer when a problem demands it.
+
+    I bring management alongside engineering: I have been a project lead, technical
+    counterpart to government datacenters and vendors, took part in a PMBOK rollout at CONASET
+    and in measuring compliance indicators, and today make product and business decisions.
+    I am the one called for problems with no manual: abandoned undocumented systems, failures
+    that do not reproduce and prototypes that have to reach production.
 
 # Ejes de especialización: lo que te diferencia, no lo que sabes usar.
 specialties:
@@ -262,12 +274,11 @@ variants:
 
     specialties:
       - es: >-
-          Autenticación ciudadana: integración con Clave Única en la construcción de SIEC3 y,
-          hoy, autenticación OpenID Connect con PKCE en producción.
+          Autenticación con OpenID Connect: integración en PHP del inicio de sesión
+          institucional de Carabineros en SIEC3 y, hoy, OpenID Connect con PKCE en producción.
         en: >-
-          Citizen authentication: integrated Clave Única, Chile's national digital identity,
-          while building SIEC3, and today run OpenID Connect authentication with PKCE in
-          production.
+          OpenID Connect authentication: integrated in PHP the national police's institutional
+          sign-in for SIEC3, and today run OpenID Connect with PKCE in production.
       - es: >-
           Agendamiento y asignación de horas: colas, flujos de atención, control del tiempo y
           permisos con ventanas de acceso.
@@ -476,12 +487,12 @@ variants:
           on Amazon RDS in production.
       - es: >-
           Diseño y consumo de APIs REST, e integración con servicios externos y plataformas de
-          reparticiones públicas, incluida autenticación con Clave Única y OpenID Connect con
-          PKCE.
+          reparticiones públicas, incluida autenticación institucional sobre OpenID Connect y,
+          hoy, OpenID Connect con PKCE.
         en: >-
           Designing and consuming REST APIs, and integrating with external services and public
-          sector platforms, including authentication with Clave Única and OpenID Connect with
-          PKCE.
+          sector platforms, including institutional sign-in over OpenID Connect and, today,
+          OpenID Connect with PKCE.
       - es: >-
           Mantención y mejora de sistemas existentes, incluidos entornos legacy sin
           documentación: corrección de errores, rendimiento, refactorización y, cuando hace
@@ -782,3 +793,119 @@ variants:
         en: >-
           Solution assessment: taking prototypes to deployed systems while identifying security
           gaps and scalability limits.
+
+  sut:
+    label:
+      es: "Desarrollo fullstack en el Estado con agentes de IA, seguridad y estándares empresariales"
+      en: "Government fullstack development with AI agents, security and enterprise standards"
+
+    headline:
+      es: "Ingeniero de Software Fullstack Senior · TypeScript, Desarrollo Agéntico y Servicios del Estado"
+      en: "Senior Fullstack Software Engineer · TypeScript, Agentic Development and Government Services"
+
+    tagline:
+      es: >-
+        Construyo con agentes de IA sin bajar el estándar: especificaciones, guardrails, evals
+        y revisión humana de todo lo que se integra, en sistemas que manejan información del
+        Estado.
+      en: >-
+        I build with AI agents without lowering the bar: specs, guardrails, evals and human
+        review of everything that gets merged, on systems that handle government information.
+
+    summary:
+      es: >
+        Ingeniero de software fullstack con más de 15 años de experiencia, buena parte de ella en
+        proyectos del Estado. En CONASET operé el sistema de exámenes de conducir que usan las
+        municipalidades, con responsabilidad sobre bases de datos, migraciones, respaldos y
+        pruebas de seguridad, y fui la contraparte técnica con los datacenters del Ministerio de
+        Transportes. Ahí mismo fui jefe de proyecto y único desarrollador de SIEC3, el sistema
+        de estadísticas de accidentes de tránsito de Carabineros, donde integré en PHP el
+        inicio de sesión institucional sobre OpenID Connect.
+
+        Hoy, en el equipo fundador de CaptaLog, diseño, construyo y opero una plataforma web y
+        una aplicación móvil en producción. La aplicación lleva su propio backend local en
+        TypeScript, con base de datos, migraciones, cola de envíos y conciliación con el
+        servidor. La plataforma usa autenticación OpenID Connect con PKCE, permisos por recurso,
+        traza de auditoría, pruebas automatizadas y análisis estático de seguridad en cada
+        cambio. Desarrollo con agentes de IA como práctica habitual, con especificaciones,
+        guardrails, un ciclo de retroalimentación y evals, y reviso todo lo que generan antes de
+        integrarlo.
+
+        A lo técnico sumo gestión: jefatura de proyectos, contraparte de proveedores y
+        datacenters, la implementación de PMBOK en CONASET y la medición de indicadores de
+        cumplimiento del Ministerio de Transportes.
+      en: >
+        Fullstack software engineer with 15+ years of experience, much of it on government
+        projects. At CONASET I ran the driving test system used by municipalities, responsible
+        for databases, migrations, backups and security testing, and acted as technical
+        counterpart to the Ministry of Transport datacenters. In the same role I was project
+        lead and sole developer of SIEC3, the national police's road accident statistics
+        system, where I integrated in PHP the institution's sign-in over OpenID Connect.
+
+        Today, on CaptaLog's founding team, I design, build and run a web platform and a mobile
+        app in production. The app carries its own local backend in TypeScript, with a
+        database, migrations, an outbound queue and server reconciliation. The platform uses
+        OpenID Connect authentication with PKCE, per-resource permissions, an audit trail,
+        automated tests and static security analysis on every change. I build with AI agents
+        as everyday practice, with specs, guardrails, a feedback loop and evals, and I review
+        everything they generate before it is merged.
+
+        I bring management alongside engineering: project leadership, vendor and datacenter
+        counterpart work, the PMBOK rollout at CONASET and measuring compliance indicators for
+        the Ministry of Transport.
+
+    specialties:
+      - es: >-
+          Desarrollo agéntico con control: especificaciones y convenciones escritas antes de
+          implementar, guardrails sobre lo que cada agente puede ejecutar, un ciclo de
+          retroalimentación con pruebas y análisis en cada cambio, evals de lo generado y
+          revisión humana antes de integrar.
+        en: >-
+          Agentic development under control: written specs and conventions before
+          implementation, guardrails on what each agent can run, a feedback loop with tests and
+          analysis on every change, evals of the generated output and human review before
+          merging.
+      - es: >-
+          TypeScript de punta a punta: backend local offline-first con SQLite, Drizzle ORM y
+          migraciones, interfaces en React y React Native, y pruebas en Node.js con Jest.
+        en: >-
+          TypeScript end to end: an offline-first local backend with SQLite, Drizzle ORM and
+          migrations, React and React Native interfaces, and tests on Node.js with Jest.
+      - es: >-
+          Seguridad desde el diseño: OpenID Connect con PKCE, permisos por usuario y recurso,
+          traza de auditoría, análisis estático de seguridad y manejo de secretos en el
+          despliegue.
+        en: >-
+          Security by design: OpenID Connect with PKCE, per-user and per-resource permissions,
+          an audit trail, static security analysis and secrets handling in deployment.
+      - es: >-
+          Integración con servicios del Estado: inicio de sesión institucional de Carabineros
+          sobre OpenID Connect en SIEC3, contraparte técnica con
+          datacenters ministeriales e integración entre bases de datos de distintas
+          reparticiones, incluidos entornos legacy sin documentación.
+        en: >-
+          Integration with government services: the national police's institutional sign-in
+          over OpenID Connect in SIEC3, technical counterpart to
+          ministry datacenters and integration across databases of several public agencies,
+          including undocumented legacy environments.
+      - es: >-
+          Diseño de APIs y modelos de datos: APIs REST con contratos versionados que se
+          verifican en integración continua, y bases de datos relacionales en PostgreSQL y
+          MySQL, con migraciones y respaldos en producción.
+        en: >-
+          API and data model design: REST APIs with versioned contracts checked in continuous
+          integration, and relational databases on PostgreSQL and MySQL, with migrations and
+          backups in production.
+      - es: >-
+          Entrega continua y operación: pruebas unitarias, de integración y de sistema, CI en
+          cada commit, contenedores Docker desplegados con Kamal sobre AWS, y observabilidad en
+          producción.
+        en: >-
+          Continuous delivery and operations: unit, integration and system tests, CI on every
+          commit, Docker containers deployed with Kamal on AWS, and production observability.
+      - es: >-
+          Liderazgo técnico: jefe de proyecto en SIEC3 y en el sistema de ficha social de
+          Quillota, y decisiones técnicas y de producto en el equipo fundador de CaptaLog.
+        en: >-
+          Technical leadership: project lead on SIEC3 and on Quillota's social registry system,
+          and technical and product decisions on CaptaLog's founding team.

@@ -1,7 +1,7 @@
 degrees:
   - title:
-      es: "Ingeniería Civil Informática — Egresado"
-      en: "Computer Engineering — Coursework completed"
+      es: "Licenciado en Ciencias de la Ingeniería Informática · Egresado de Ingeniería Civil Informática"
+      en: "B.Sc. in Engineering Sciences (Computer Science) · Computer Engineering coursework completed"
     institution:
       es: "Universidad Técnica Federico Santa María, Valparaíso"
       en: "Universidad Técnica Federico Santa María, Valparaíso, Chile"
@@ -31,8 +31,8 @@ degrees:
 
 leadership:
   label:
-    es: Liderazgo y comunicación
-    en: Leadership and communication
+    es: Liderazgo, gestión y comunicación
+    en: Leadership, management and communication
   items:
     - es: >-
         Jefe de planificación en proyecto de administración de recursos en una dirección de
@@ -40,6 +40,18 @@ leadership:
       en: >-
         Planning lead on a resource management project for a municipal community development
         department.
+    - es: >-
+        Jefe de proyecto y único desarrollador de SIEC3, el sistema de estadísticas de accidentes
+        de tránsito de Carabineros: planificación, levantamiento con la institución y entrega.
+      en: >-
+        Project lead and sole developer of SIEC3, the national police's road accident statistics
+        system: planning, requirements with the institution and delivery.
+    - es: >-
+        Contraparte técnica frente a datacenters y proveedores del Ministerio de Transportes, y
+        medición de un indicador de cumplimiento interno a partir de la mesa de ayuda.
+      en: >-
+        Technical counterpart to Ministry of Transport datacenters and vendors, and measurement
+        of an internal compliance indicator from the help desk.
     - es: "Presentaciones y exposiciones en ferias y conferencias de innovación y emprendimiento."
       en: "Talks and presentations at innovation and entrepreneurship fairs and conferences."
     - es: "Coordinación de talleres y actividades juveniles; dictado de charlas de bienvenida."

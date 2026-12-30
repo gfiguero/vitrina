@@ -909,3 +909,93 @@ variants:
         en: >-
           Technical leadership: project lead on SIEC3 and on Quillota's social registry system,
           and technical and product decisions on CaptaLog's founding team.
+
+  ai:
+    label:
+      es: "Backend e ingeniería de IA: LLMs, agentes y MCP"
+      en: "Backend and AI engineering: LLMs, agents and MCP"
+
+    headline:
+      es: "Ingeniero de Software Backend · Integración de LLMs, Agentes de IA y AWS"
+      en: "Backend Software Engineer · LLM Integration, AI Agents and AWS"
+
+    tagline:
+      es: >-
+        Conecto modelos de lenguaje con sistemas reales: herramientas con permisos, guardrails,
+        evals y la operación que hace falta para que aguanten producción.
+      en: >-
+        I connect language models to real systems: tools with permissions, guardrails, evals and
+        the operations work it takes to hold up in production.
+
+    summary:
+      es: >
+        Ingeniero de software con más de 15 años de experiencia en desarrollo backend, APIs, bases
+        de datos relacionales y servicios en AWS. Hoy, en el equipo fundador de CaptaLog, diseñé y
+        construí la integración de LLMs de la plataforma: un servidor Model Context Protocol (MCP)
+        que expone su dominio como herramientas que los modelos invocan por function calling, con
+        los permisos de cada usuario, y sobre el cual corren flujos agénticos de varios pasos.
+
+        Trabajo a diario con agentes de IA bajo control: especificaciones escritas, guardrails que
+        limitan lo que cada agente puede ejecutar, pruebas y análisis de seguridad en cada cambio,
+        evals de lo generado y revisión humana antes de integrar. He desarrollado prototipos de
+        recuperación aumentada (RAG) con embeddings y búsqueda vectorial, tengo experiencia con
+        Amazon Bedrock y con modelos locales vía Ollama, y uso Python para automatización, integración con APIs externas
+        y análisis de datos.
+
+        A lo técnico sumo gestión y resolución de problemas: fui jefe de proyecto de SIEC3 para
+        Carabineros y contraparte técnica de los datacenters del Ministerio de Transportes, y hoy
+        participo en las decisiones de producto y de negocio de CaptaLog.
+      en: >
+        Software engineer with 15+ years of experience in backend development, APIs, relational
+        databases and AWS services. Today, on CaptaLog's founding team, I designed and built the
+        platform's LLM integration: a Model Context Protocol (MCP) server exposing its domain as
+        tools models invoke through function calling, under each user's permissions, with
+        multi-step agentic workflows running on top of it.
+
+        I work daily with AI agents under control: written specs, guardrails that limit what each
+        agent can run, tests and security analysis on every change, evals of the generated output
+        and human review before merging. I have built retrieval-augmented generation (RAG)
+        prototypes with embeddings and vector search, have experience with Amazon Bedrock and
+        with local models through Ollama, and I use Python for automation, integration with external APIs and data analysis.
+
+        I bring management and problem solving alongside engineering: I was project lead on SIEC3
+        for the national police and technical counterpart to the Ministry of Transport
+        datacenters, and today I take part in CaptaLog's product and business decisions.
+
+    specialties:
+      - es: >-
+          Agentes y herramientas: servidores MCP propios, function calling y flujos agénticos de
+          varios pasos que operan sobre el dominio real de la plataforma.
+        en: >-
+          Agents and tools: in-house MCP servers, function calling and multi-step agentic
+          workflows operating on the platform's real domain.
+      - es: >-
+          Modelos y recuperación de información: integración de LLMs, prototipos de RAG con
+          embeddings y búsqueda vectorial, Amazon Bedrock y modelos locales con Ollama.
+        en: >-
+          Models and retrieval: LLM integration, RAG prototypes with embeddings and vector search, Amazon Bedrock
+          and local models with Ollama.
+      - es: >-
+          Evaluación y gobernanza de IA: evals contra criterios escritos, guardrails, permisos por
+          usuario y revisión humana.
+        en: >-
+          AI evaluation and governance: evals against written criteria, guardrails, per-user
+          permissions and human review.
+      - es: >-
+          Backend y datos: APIs REST con contratos versionados, PostgreSQL y MySQL, y
+          automatización e integración de APIs en Python.
+        en: >-
+          Backend and data: REST APIs with versioned contracts, PostgreSQL and MySQL, and
+          automation and API integration in Python.
+      - es: >-
+          Seguridad: autenticación con OAuth 2.0 y OpenID Connect con PKCE, control de acceso y
+          análisis estático en cada cambio.
+        en: >-
+          Security: authentication with OAuth 2.0 and OpenID Connect with PKCE, access control and
+          static analysis on every change.
+      - es: >-
+          Entrega y operación: Docker, Git, CI/CD, pruebas automatizadas, observabilidad y control
+          de costos sobre AWS.
+        en: >-
+          Delivery and operations: Docker, Git, CI/CD, automated testing, observability and cost
+          control on AWS.

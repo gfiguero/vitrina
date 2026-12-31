@@ -59,6 +59,10 @@ groups:
       - { es: Liderazgo de equipos, en: Team leadership }
       - { es: Gestión de proyectos, en: Project management }
       - PMBOK
+      - Scrum
+      - Kanban
+      - Jira
+      - Redmine
       - { es: Planificación y seguimiento, en: Planning and tracking }
       - { es: Gestión de proveedores, en: Vendor management }
       - { es: Indicadores de gestión (KPI), en: Performance indicators (KPI) }

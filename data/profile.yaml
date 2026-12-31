@@ -999,3 +999,99 @@ variants:
         en: >-
           Delivery and operations: Docker, Git, CI/CD, automated testing, observability and cost
           control on AWS.
+
+  leadership:
+    label:
+      es: "Liderazgo técnico y gestión de proyectos TI"
+      en: "Technical leadership and IT project management"
+
+    headline:
+      es: "Líder Técnico y Jefe de Proyectos TI · Desarrollo de Software, Nube e IA Aplicada"
+      en: "Technical Lead and IT Project Manager · Software Development, Cloud and Applied AI"
+
+    tagline:
+      es: >-
+        Mido, calculo, me comprometo y entrego: dirijo proyectos de software con el criterio de
+        quien también sabe construirlos.
+      en: >-
+        I measure, estimate, commit and deliver: I run software projects with the judgement of
+        someone who also knows how to build them.
+
+    summary:
+      es: >
+        Líder técnico y jefe de proyectos con más de 15 años en desarrollo de software. En AIM
+        Manager lideré un equipo de 3 a 4 personas: dirigí la priorización, asigné el trabajo en
+        Jira y revisé el código que entraba a producción. En CONASET encaminé proyectos de salud,
+        educación, tecnología, seguridad y operaciones, fui la contraparte técnica de proveedores
+        y datacenters del Ministerio de Transportes, y fui jefe de proyecto de SIEC3, el sistema
+        de estadísticas de accidentes de tránsito de Carabineros.
+
+        Hoy, en el equipo fundador de CaptaLog, tomo decisiones técnicas, de producto y de
+        negocio, y he sido el referente técnico de los desarrolladores junior. Diseñé su
+        aplicación móvil y su integración con asistentes de IA, y trabajo con agentes de IA bajo
+        control: especificaciones, guardrails, evals y revisión humana.
+
+        Trabajo con Scrum y Kanban, los he promovido en equipos que no usaban metodología y he
+        capacitado a varios equipos para implementar Scrum. Estimo, me comprometo y entrego; y
+        cuando aparece un problema, lo levanto, lo comunico, lo discuto con el equipo y aplico
+        la decisión.
+      en: >
+        Technical lead and project manager with 15+ years in software development. At AIM Manager
+        I led a team of 3 to 4 people: I ran prioritisation, assigned the work in Jira and
+        reviewed the code going into production. At CONASET I steered projects in health,
+        education, technology, safety and operations, was the technical counterpart to vendors
+        and to the Ministry of Transport datacenters, and was project lead on SIEC3, the national
+        police's road accident statistics system.
+
+        Today, on CaptaLog's founding team, I make technical, product and business decisions, and
+        have been the technical reference for the junior developers. I designed its mobile app
+        and its integration with AI assistants, and I work with AI agents under control: specs,
+        guardrails, evals and human review.
+
+        I work with Scrum and Kanban, have promoted them in teams without a methodology and have
+        trained several teams to adopt Scrum. I estimate, commit and deliver; and when a problem
+        appears, I assess it, communicate it, discuss it with the team and apply the decision.
+
+    specialties:
+      - es: >-
+          Liderazgo de equipos de desarrollo: priorización, asignación de tareas, revisión de
+          código y apoyo a desarrolladores junior.
+        en: >-
+          Leading development teams: prioritisation, task assignment, code review and support for
+          junior developers.
+      - es: >-
+          Gestión de proyectos TI: planificación, estimación, seguimiento y entrega con Scrum,
+          Kanban, Jira, Redmine y prácticas de PMBOK.
+        en: >-
+          IT project management: planning, estimation, tracking and delivery with Scrum, Kanban,
+          Jira, Redmine and PMBOK practices.
+      - es: >-
+          Contraparte técnica de proveedores y presentación de avances a autoridades, clientes y
+          áreas de negocio.
+        en: >-
+          Technical counterpart to vendors, and progress reporting to authorities, clients and
+          business areas.
+      - es: >-
+          Arquitectura e integraciones: APIs REST con contratos versionados, bases de datos
+          relacionales y servicios en AWS, con control de costos.
+        en: >-
+          Architecture and integrations: REST APIs with versioned contracts, relational databases
+          and AWS services, with cost control.
+      - es: >-
+          Modernización de sistemas heredados sin documentación, con migración de datos y
+          continuidad operacional.
+        en: >-
+          Modernising undocumented legacy systems, with data migration and operational
+          continuity.
+      - es: >-
+          Desarrollo agéntico con gobernanza: especificaciones, guardrails, evals y revisión
+          humana antes de integrar.
+        en: >-
+          Agentic development with governance: specs, guardrails, evals and human review before
+          merging.
+      - es: >-
+          Indicadores para decidir: KPI, dashboards en Power BI, Tableau y QuickSight, y Excel
+          avanzado.
+        en: >-
+          Metrics for decisions: KPIs, dashboards in Power BI, Tableau and QuickSight, and
+          advanced Excel.

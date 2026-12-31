@@ -30,6 +30,18 @@ roles:
         en: >-
           Founding team member, involved in product, technical and business decisions.
       - es: >-
+          Referente técnico de los desarrolladores junior en un equipo que llegó a 5 o 6
+          desarrolladores, y toma de decisiones técnicas junto al otro socio fundador.
+        en: >-
+          Technical reference for the junior developers in a team that reached 5 or 6
+          developers, making the technical decisions together with the other founding partner.
+      - es: >-
+          Coordinación de reuniones y visitas con municipalidades y posibles clientes, y
+          presentación de avances.
+        en: >-
+          Arranged meetings and visits with municipalities and prospective clients, and
+          presented progress.
+      - es: >-
           Diseño y desarrollo desde cero de la aplicación móvil con arquitectura offline-first,
           en React Native sobre Expo, para iOS y Android. Más de un año de desarrollo continuo;
           actualmente publicada en App Store y Google Play.
@@ -197,11 +209,23 @@ roles:
       en: Lead Fullstack Engineer
     start: 2021
     end: 2023
-    stack: [Ruby on Rails, Stimulus, Turbo, PostgreSQL, Tailwind, Docker, Tableau, Power BI]
+    stack: [Ruby on Rails, Stimulus, Turbo, PostgreSQL, Tailwind, Docker, Tableau, Power BI, Jira]
     tags: [liderazgo, datos, legacy]
     highlights:
-      - es: Liderazgo técnico en soluciones de gestión operacional automatizada.
-        en: Technical leadership on automated operational management solutions.
+      - es: >-
+          Liderazgo técnico de un equipo de 3 a 4 personas en soluciones de gestión operacional
+          automatizada: dirigí la priorización, asigné las tareas en Jira y revisé el código que
+          entraba a producción.
+        en: >-
+          Technical lead of a team of 3 to 4 people on automated operational management
+          solutions: ran prioritisation, assigned the work in Jira and reviewed the code going
+          into production.
+      - es: >-
+          Desarrollo de una API de integración y documentación de una API existente, en plazos
+          estimados y comprometidos por mí.
+        en: >-
+          Built an integration API and documented an existing one, on timelines I estimated and
+          committed to.
       - es: >-
           Sistema de permisos y accesos con control horario y ventanas de acceso por usuario y
           recurso.
@@ -255,6 +279,14 @@ roles:
           OpenID Connect. The code was delivered to the national police's official
           repositories.
       - es: >-
+          Presentación de los avances de SIEC3 a Carabineros: coordiné las reuniones con el
+          departamento OS2 para contar con capitanes y generales, y revisar juntos el avance y
+          las necesidades siguientes.
+        en: >-
+          Reported SIEC3 progress to the national police: arranged the meetings with its OS2
+          department so that captains and generals attended, and reviewed progress and upcoming
+          needs with them.
+      - es: >-
           Operación y mantención en CONASET del sistema de exámenes de conducir que usan las
           municipalidades, en todos sus frentes: soporte directo a los municipios,
           administración de sistemas y bases de datos, y actualización del banco de preguntas.
@@ -263,10 +295,10 @@ roles:
           every front: direct support to municipalities, systems and database administration,
           and updates to the question bank.
       - es: >-
-          Migraciones, respaldos, reparaciones y pruebas de seguridad sobre el sistema en
-          producción.
+          Migraciones de bases de datos, respaldos, reparaciones y pruebas de seguridad sobre el
+          sistema en producción.
         en: >-
-          Migrations, backups, repairs and security testing on the production system.
+          Database migrations, backups, repairs and security testing on the production system.
       - es: >-
           Participación en la construcción de la mesa de ayuda sobre Redmine, con un lector de
           correo que encadenaba en un solo hilo cada conversación de soporte. Así se pudo medir
@@ -283,6 +315,14 @@ roles:
         en: >-
           Technical counterpart to the Ministry of Transport datacenters, managed as a service
           provider, and to the external development and support vendors.
+      - es: >-
+          Encaminé proyectos de áreas distintas de CONASET —salud, educación, tecnología,
+          seguridad y operaciones— desde un equipo pequeño y transversal, participando en la
+          coordinación entre las áreas y los proveedores.
+        en: >-
+          Steered projects across different areas of CONASET — health, education, technology,
+          safety and operations — from a small cross-functional team, taking part in the
+          coordination between the areas and the vendors.
       - es: >-
           Participación en la implementación parcial de PMBOK en CONASET, partiendo por tres
           pilares iniciales para mejorar la gestión de proyectos de forma progresiva.
